@@ -1,0 +1,67 @@
+
+# Data and sensitive information
+data/
+datasets/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.pickle
+*.sql
+*.db
+*.sqlite
+*.jsonl
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+token*.json
+secrets/
+
+# Python environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# AI and ML models
+*.h5
+*.hdf5
+*.keras
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.npy
+*.npz
+
+# Notebook protection
+.ipynb_checkpoints/
+*.ipynb
+
+# Experiment outputs
+outputs/
+results/
+logs/
+*.log
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives
+*.zip
+*.rar
+*.7z
